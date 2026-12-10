@@ -25,23 +25,30 @@ date_format: Jan 2006
 item:
 - certificate_url: ""
   date_end: ""
+  date_start: "2026-11-30"
+  description: ""
+  organization: Indian Society for Medical Statistics-SGPIMS, Lucknow
+  organization_url: https://www.isms-ind.org/
+  title: Best Oral Presentation Award in ISMSCON 2026
+- certificate_url: ""
+  date_end: ""
   date_start: "2025-06-06"
   description: ""
-  organization: St. John's National Academy of Health Sciences
+  organization: St. John's National Academy of Health Sciences, Bangalore
   organization_url: https://www.stjohns.in/
   title: Best Poster Presentation Award in 5th Annual Research Day, 2025
 - certificate_url: ""
   date_end: ""
   date_start: "2023-11-04"
   description: ""
-  organization: Indian Society for Medical Statistics
+  organization: Indian Society for Medical Statistics-MGU, Kottayam
   organization_url: https://www.isms-ind.org/
   title: Best Oral Presentation Award in ISMSCON 2023
 - certificate_url: https://drive.google.com/file/d/1C1bJqStzHp5yxb-FaAdSqubWA2tXxRmj/view?usp=sharing
   date_end: ""
   date_start: "2022-11-25"
   description: ""
-  organization: Indian Society for Medical Statistics
+  organization: Indian Society for Medical Statistics-KIMS, Karad
   organization_url: https://www.isms-ind.org/
   title: Best Oral Presentation Award in ISMSCON 2022
   url: ""
