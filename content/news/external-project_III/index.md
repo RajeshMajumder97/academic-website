@@ -9,7 +9,7 @@ image:
 summary: A Longitudinal Framework for Evaluating Environmental Exposures and Cardiovascular Risk
 tags:
 - Blogs
-title: Exposome to Health: Moving Beyond Association to Causal Inference
+title: Exposome to Health- Moving Beyond Association to Causal Inference
 categories:
 - R
 ---
