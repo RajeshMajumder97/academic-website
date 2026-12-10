@@ -22,6 +22,14 @@ date_format: Jan 2006
 #   Leave `date_end` empty if it's your current employer.
 #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
 experience:
+  - title: Project Research Scientist II (Non-Medical)
+    company: National Disease Modelling Consortium (NDMC)-IIT-B | St. John’s Research Institute, India
+    company_url:  'https://www.ndmconsortium.com/people/#Researchers' | 'https://sjri.res.in/'
+#    company_logo: org-gc
+    location: Bangaluru, Karnataka, India
+    date_start: '2026-08-01'
+
+
   - title: Research Assistant (Statistician)
     company: Data Science Team at St. John's Research Institute
     company_url: 'https://sjri.res.in/'
