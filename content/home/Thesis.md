@@ -23,7 +23,7 @@ content:
 
 ## Journal articles
 
--[Kaleem Ullah M, Mohan A, Thimmulappa RK, et al. Small Airway Dysfunction Affects One in Five Indian Adolescents: The Multicity APEAL Study. Clin Exp Allergy. Published online August 24, 2026. doi:10.1111/cea.70423](https://onlinelibrary.wiley.com/doi/10.1111/cea.70423)
+- [Kaleem Ullah M, Mohan A, Thimmulappa RK, et al. Small Airway Dysfunction Affects One in Five Indian Adolescents: The Multicity APEAL Study. Clin Exp Allergy. Published online August 24, 2026. doi:10.1111/cea.70423](https://onlinelibrary.wiley.com/doi/10.1111/cea.70423)
 
 - [Majumder R, Kurpad AV, Sachdev HS, Kuriyan R, Thomas T, Ghosh S. Untangling weight from height: A generalised body mass index (gBMI) approach to evaluating child and adolescent nutritional status in India. Indian J Med Res. 2026;163:655-63. doi: 10.25259/IJMR_2555_2025.](https://ijmr.org.in/untangling-weight-from-height-a-generalised-body-mass-index-gbmi-approach-to-evaluating-child-and-adolescent-nutritional-status-in-india/)
 
