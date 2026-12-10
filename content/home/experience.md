@@ -27,7 +27,7 @@ experience:
     company_url:  'https://www.ndmconsortium.com/people/#Researchers'
 #    company_logo: org-gc
     location: Bangaluru, Karnataka, India
-    date_start: '2026-08-01'
+    date_start: '2026-04-17'
 
 
   - title: Research Assistant (Statistician)
