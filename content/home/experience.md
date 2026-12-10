@@ -24,7 +24,7 @@ date_format: Jan 2006
 experience:
   - title: Project Research Scientist II (Non-Medical)
     company: National Disease Modelling Consortium (NDMC)-IIT-B | St. John’s Research Institute, India
-    company_url:  'https://www.ndmconsortium.com/people/#Researchers' | 'https://sjri.res.in/'
+    company_url:  'https://www.ndmconsortium.com/people/#Researchers'
 #    company_logo: org-gc
     location: Bangaluru, Karnataka, India
     date_start: '2026-08-01'
